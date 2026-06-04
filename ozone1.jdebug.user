@@ -1,0 +1,42 @@
+
+GraphedExpression="(pid_left).Kd", Color=#a00909
+GraphedExpression="(pid_left).Ki", Color=#09a01b
+GraphedExpression="current_speed_left", Color=#09a087
+GraphedExpression="(pid_left).target", Color=#0984a0
+GraphedExpression="left_pwm_out", DisplayFormat=DISPLAY_FORMAT_DEC, Color=#0964a0
+GraphedExpression="current_speed_right", Color=#094fa0
+GraphedExpression="(pid_right).target", Color=#0940a0
+OpenDocument="empty.c", FilePath="D:/sftoware/TI_CCS/mspm0_sdk_2_10_00_04/examples/nortos/LP_MSPM0G3507/driverlib/empty/empty.c", Line=25
+OpenDocument="task_motor.c", FilePath="D:/sftoware/TI_CCS/mspm0_sdk_2_10_00_04/examples/nortos/LP_MSPM0G3507/driverlib/empty/keil/app/task_motor.c", Line=78
+OpenDocument="queue.c", FilePath="D:/sftoware/TI_CCS/mspm0_sdk_2_10_00_04/examples/nortos/LP_MSPM0G3507/driverlib/empty/keil/FreeRTOS/queue.c", Line=2418
+OpenDocument="tasks.c", FilePath="D:/sftoware/TI_CCS/mspm0_sdk_2_10_00_04/examples/nortos/LP_MSPM0G3507/driverlib/empty/keil/FreeRTOS/tasks.c", Line=5816
+OpenToolbar="Debug", Floating=0, x=0, y=0
+OpenWindow="Call Stack", DockArea=RIGHT, x=0, y=3, w=793, h=147, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Registers 1", DockArea=RIGHT, x=0, y=4, w=793, h=138, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, FilteredItems=[], RefreshRate=1
+OpenWindow="Disassembly", DockArea=RIGHT, x=0, y=0, w=793, h=144, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Global Data", DockArea=RIGHT, x=0, y=1, w=793, h=268, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Watched Data 1", DockArea=LEFT, x=0, y=0, w=764, h=849, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Data Sampling", DockArea=BOTTOM, x=1, y=0, w=853, h=632, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VisibleTab=0, UniformSampleSpacing=0
+OpenWindow="Timeline", DockArea=BOTTOM, x=0, y=0, w=1706, h=632, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=1, DataPaneShown=1, PowerPaneShown=0, CodePaneShown=0, PinCursor="Cursor Movable", TimePerDiv="1 s / Div", TimeStampFormat="Time", DataGraphDrawAsPoints=0, DataGraphLegendShown=1, DataGraphUniformSampleSpacing=0, DataGraphLegendPosition="70;0", PowerGraphDrawAsPoints=0, PowerGraphLegendShown=0, PowerGraphAvgFilterTime=Off, PowerGraphAvgFilterLen=Off, PowerGraphUniformSampleSpacing=0, PowerGraphLegendPosition="1445;-75", CodeGraphLegendShown=0, CodeGraphLegendPosition="1452;0"
+OpenWindow="FreeRTOS", DockArea=RIGHT, x=0, y=2, w=793, h=148, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, Showing="Task List"
+TableHeader="Global Data", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Location";"Size";"Type";"Scope"], ColWidths=[277;100;120;100;100;404]
+TableHeader="Call Stack", SortCol="Function", SortOrder="ASCENDING", VisibleCols=["Function";"Stack Frame";"Source";"PC";"Return Address";"Stack Used"], ColWidths=[144;157;224;113;168;120]
+TableHeader="Data Sampling Table", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";" (pid_left).Kd";" (pid_left).Ki";" current_speed_left";" (pid_left).target";" left_pwm_out";" current_speed_right";" (pid_right).target"], ColWidths=[100;100;100;100;100;100;100;100;100]
+TableHeader="Data Sampling Setup", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Type";"Value";"Min";"Max";"Average";"# Changes";"Min. Change";"Max. Change"], ColWidths=[184;168;100;100;100;110;130;150;150]
+TableHeader="Power Sampling", SortCol="Index", SortOrder="ASCENDING", VisibleCols=["Index";"Time";"Ch 0"], ColWidths=[100;100;100]
+TableHeader="Task List", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Run Count";"Priority";"Status";"Timeout";"Stack Info (Free / Size)";"ID";"Mutex Count";"Notified Value";"Notify State"], ColWidths=[110;110;110;110;110;110;110;110;110;110]
+TableHeader="Registers 1", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Description"], ColWidths=[100;157;506]
+TableHeader="Watched Data 1", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Value";"Location";"Refresh"], ColWidths=[226;202;156;180]
+TableHeader="RegisterSelectionDialog", SortCol="None", SortOrder="ASCENDING", VisibleCols=[], ColWidths=[]
+TableHeader="TargetExceptionDialog", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Address";"Description"], ColWidths=[27;27;27;26]
+WatchedExpression="current_speed_left", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="left_pwm_out", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="(pid_left).output", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="(pid_left).target", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="(pid_left).Kd", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="(pid_left).Ki", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="(pid_left).Kp", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="current_speed_right", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="final_pwm_left", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="target", RefreshRate=5, Window=Watched Data 1
+WatchedExpression="(pid_right).target", RefreshRate=5, Window=Watched Data 1
